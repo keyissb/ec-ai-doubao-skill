@@ -37,7 +37,7 @@ DEVICE_NAME = "飞书豆包工作"  # 默认客户端名；--client 或 EC_AI_CL
 CLIENT_NAME_MAX = 20
 DEVICE_PLATFORM = "doubao-work"
 POLL_INTERVAL_S = 3
-DEFAULT_WAIT_S = 0  # 豆包等工具要等命令结束才显示输出：login 打印链接后立刻结束，员工授权后再运行一次 login
+DEFAULT_WAIT_S = 300
 HTTP_TIMEOUT_S = 150
 LEVELS = {"公开": "PUBLIC", "内部": "INTERNAL", "敏感": "SENSITIVE", "机密": "CONFIDENTIAL"}
 
